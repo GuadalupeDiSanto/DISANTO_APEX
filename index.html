@@ -7,23 +7,41 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Inter:wght@400;500;600;700&family=Science+Gothic:wght@500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="css/styles.css">
+  
 </head>
 
 <body>
 
-    <div class="site-bg"></div>
-<div class="cursor-glow"></div>
-    
-    
+  <div class="spotlight" aria-hidden="true"></div>
+  
   <header class="navbar">
     <a href="#" class="logo">APEX</a>
-    <nav class="nav-space"></nav>
+
+    <button class="menu-toggle" id="menuToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-menu" id="navMenu">
+       <a href="#hero">INICIO</a>
+      <a href="#beneficios">BENEFICIOS</a>
+      <a href="#tecnologia">TECNOLOGÍA</a>
+      <a href="#categorias">CATEGORÍAS</a>
+      <a href="#cursos">CURSOS</a>
+      <a href="#experiencia">EXPERIENCIA</a>
+      <a href="#opiniones">OPINIONES</a>
+    </nav>
   </header>
 
-  <section class="hero">
+  <section class="hero" id="hero">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="assets/videos/hero-video.mp4" type="video/mp4">
+    </video>
+
     <div class="hero-overlay"></div>
 
     <div class="hero-content">
@@ -46,66 +64,51 @@
     </div>
   </section>
 
-  <script src="script.js"></script>
-    
-    
-    <section class="features-strip">
-  <div class="feature-item">
-    <img src="assets/img/icono-velocidad.png" alt="Icono velocidad">
+ <script src="script.js"></script>
+  
+  
+  
+  <section class="benefits" id="beneficios">
+  <div class="benefit-item">
+    <img src="assets/img/icono-velocidad.png" alt="Velocidad">
     <h3>VELOCIDAD</h3>
   </div>
 
-  <div class="feature-item">
-    <img src="assets/img/icono-precision.png" alt="Icono precisión">
+  <div class="benefit-item">
+    <img src="assets/img/icono-precision.png" alt="Precisión">
     <h3>PRECISIÓN</h3>
   </div>
 
-  <div class="feature-item">
-    <img src="assets/img/icono-control.png" alt="Icono control">
+  <div class="benefit-item">
+    <img src="assets/img/icono-control.png" alt="Control">
     <h3>CONTROL</h3>
   </div>
 </section>
-    
-    
-    <!-- ========================= -->
-<!-- MÁS QUE UN SIMULADOR -->
-<!-- ========================= -->
+  
+  
+  
+  <section class="about-sim" id="simulador">
+  <div class="about-sim-text">
+    <h2>
+      MÁS QUE UN
+      <span>SIMULADOR</span>
+    </h2>
 
-<section class="about">
+    <p>
+      En APEX transformamos cada vuelta en rendimiento real.
+      Entrená con tecnología profesional y preparate para
+      <strong>competir al máximo nivel.</strong>
+    </p>
+  </div>
 
-    <div class="about-text">
-
-        <span class="section-tag">
-            EXPERIENCIA APEX
-        </span>
-
-        <h2>
-            MÁS QUE UN
-            <span>SIMULADOR</span>
-        </h2>
-
-        <p>
-            En APEX transformamos cada vuelta en rendimiento real.
-            Entrená con tecnología profesional y preparate para
-            competir al máximo nivel.
-        </p>
-
-    </div>
-
-    <div class="about-image">
-
-        <img
-            src="assets/img/simuladores-apex.png"
-            alt="Sala de simuladores APEX">
-
-    </div>
-
+  <div class="about-sim-image">
+    <img src="assets/img/simuladores-apex.png" alt="Simuladores APEX">
+  </div>
 </section>
-
-    
-    
-    <section class="tech-section">
-
+  
+  
+  
+  <section class="tech-section" id="tecnologia">
   <div class="tech-header">
     <h2>
       TECNOLOGÍA QUE
@@ -120,17 +123,24 @@
 
   <div class="tech-cards">
 
-    <article class="flip-card">
-      <div class="flip-inner">
-        <div class="flip-front">
+    <article class="tech-card">
+      <div class="tech-card-inner">
+        <div class="tech-card-front">
           <img src="assets/img/card-hardware.png" alt="Hardware profesional">
-          <div class="card-label">
+          <svg class="card-border" viewBox="0 0 100 100" preserveAspectRatio="none">
+
+        <polyline
+            points="20,0 100,0 100,100 0,100 0,14 20,0"
+        />
+
+    </svg>
+          <div class="tech-card-label">
             <img src="assets/icons/icono-hardware.png" alt="">
             <span>HARDWARE PROFESIONAL</span>
           </div>
         </div>
 
-        <div class="flip-back">
+        <div class="tech-card-back">
           <img src="assets/icons/icono-hardware.png" alt="">
           <h3>HARDWARE PROFESIONAL</h3>
           <p>Simuladores de alta fidelidad que replican el comportamiento de un auto de competición.</p>
@@ -138,17 +148,24 @@
       </div>
     </article>
 
-    <article class="flip-card">
-      <div class="flip-inner">
-        <div class="flip-front">
+    <article class="tech-card">
+      <div class="tech-card-inner">
+        <div class="tech-card-front">
           <img src="assets/img/card-coaching.png" alt="Coaching personalizado">
-          <div class="card-label">
+          <svg class="card-border" viewBox="0 0 100 100" preserveAspectRatio="none">
+
+        <polyline
+            points="20,0 100,0 100,100 0,100 0,14 20,0"
+        />
+
+    </svg>
+          <div class="tech-card-label">
             <img src="assets/icons/icono-coaching.png" alt="">
             <span>COACHING PERSONALIZADO</span>
           </div>
         </div>
 
-        <div class="flip-back">
+        <div class="tech-card-back">
           <img src="assets/icons/icono-coaching.png" alt="">
           <h3>COACHING PERSONALIZADO</h3>
           <p>Cada sesión incluye análisis y recomendaciones para mejorar tu rendimiento paso a paso.</p>
@@ -156,17 +173,24 @@
       </div>
     </article>
 
-    <article class="flip-card">
-      <div class="flip-inner">
-        <div class="flip-front">
+    <article class="tech-card">
+      <div class="tech-card-inner">
+        <div class="tech-card-front">
           <img src="assets/img/card-podio.png" alt="Camino al podio">
-          <div class="card-label">
+          <svg class="card-border" viewBox="0 0 100 100" preserveAspectRatio="none">
+
+        <polyline
+            points="20,0 100,0 100,100 0,100 0,14 20,0"
+        />
+
+    </svg>
+          <div class="tech-card-label">
             <img src="assets/icons/icono-podio.png" alt="">
             <span>CAMINO AL PODIO</span>
           </div>
         </div>
 
-        <div class="flip-back">
+        <div class="tech-card-back">
           <img src="assets/icons/icono-podio.png" alt="">
           <h3>CAMINO AL PODIO</h3>
           <p>Convertí cada entrenamiento en una oportunidad para competir y superarte.</p>
@@ -175,45 +199,458 @@
     </article>
 
   </div>
-
 </section>
-    
-    
-    
-    <section class="video-cta">
+  
+  
+  
+  <section class="prep-section" id="preparacion">
+  <picture>
+    <source srcset="assets/img/preparacion-real-mobile.png" media="(max-width: 768px)">
+    <img src="assets/img/preparacion-real-desktop.png" alt="Preparación real APEX">
+  </picture>
 
-  <video class="video-bg" autoplay muted loop playsinline>
-    <source src="assets/videos/preparacion-real.mp4" type="video/mp4">
-  </video>
+  <div class="prep-overlay"></div>
 
-  <div class="video-overlay"></div>
-
-  <div class="video-content">
+  <div class="prep-content">
     <span>PREPARACIÓN REAL</span>
 
     <h2>
-      EL LÍMITE SIEMPRE
-      <br>
-      ESTÁ MÁS ADELANTE
+      EL LÍMITE<br>
+      SIEMPRE ESTÁ<br>
+      <strong>MÁS ADELANTE</strong>
     </h2>
 
     <p>
-      No se trata de llegar primero una vez. Se trata
+      No se trata de llegar primero una vez. Se trata<br>
       de estar preparado cada vez que salís a pista.
     </p>
   </div>
+</section>
+  
+  
+  
+  <section class="categories-section" id="categorias">
+  <h2>ELEGÍ TU CATEGORÍA</h2>
+
+  <div class="categories-accordion">
+
+    <article class="category-card active">
+      <button class="category-toggle">
+        <span>Abrir</span>
+        <strong>01</strong>
+      </button>
+
+      <div class="category-content">
+        <div class="category-top">
+          <span>01</span>
+          <h3>FORMULA</h3>
+        </div>
+
+        <picture>
+  <source media="(max-width: 850px)" srcset="assets/img/categoria-formula-mobile.png">
+  <img src="assets/img/categoria-formula.png" alt="Formula">
+</picture>
+
+        <div class="category-info">
+          <div><span>VELOCIDAD MÁX.</span><strong>360 KM/H</strong></div>
+          <div><span>DIFICULTAD</span><strong>★★★★★</strong></div>
+          <div><span>DURACIÓN</span><strong>30-90MIN</strong></div>
+          <div><span>NIVEL</span><strong>EXPERTO</strong></div>
+        </div>
+      </div>
+
+      <p class="category-closed-title">FORMULA</p>
+    </article>
+
+    <article class="category-card">
+      <button class="category-toggle">
+        <span>Abrir</span>
+        <strong>02</strong>
+      </button>
+
+      <div class="category-content">
+        <div class="category-top">
+          <span>02</span>
+          <h3>GT3</h3>
+        </div>
+
+        <img src="assets/img/categoria-gt3.png" alt="GT3">
+
+        <div class="category-info">
+          <div><span>VELOCIDAD</span><strong>290 KM/H</strong></div>
+          <div><span>DIFICULTAD</span><strong>★★★★☆</strong></div>
+          <div><span>DURACIÓN</span><strong>45-180MIN</strong></div>
+          <div><span>NIVEL</span><strong>INTERMEDIO</strong></div>
+        </div>
+      </div>
+
+      <p class="category-closed-title">GT3</p>
+    </article>
+
+    <article class="category-card">
+      <button class="category-toggle">
+        <span>Abrir</span>
+        <strong>03</strong>
+      </button>
+
+      <div class="category-content">
+        <div class="category-top">
+          <span>03</span>
+          <h3>RALLY</h3>
+        </div>
+
+        <img src="assets/img/categoria-rally.png" alt="Rally">
+
+        <div class="category-info">
+          <div><span>VELOCIDAD</span><strong>200 KM/H</strong></div>
+          <div><span>DIFICULTAD</span><strong>★★★★★</strong></div>
+          <div><span>DURACIÓN</span><strong>3-15MIN POR TRAMO</strong></div>
+          <div><span>NIVEL</span><strong>AVANZADO</strong></div>
+        </div>
+      </div>
+
+      <p class="category-closed-title">RALLY</p>
+    </article>
+
+    <article class="category-card">
+      <button class="category-toggle">
+        <span>Abrir</span>
+        <strong>04</strong>
+      </button>
+
+      <div class="category-content">
+        <div class="category-top">
+          <span>04</span>
+          <h3>ENDURANCE</h3>
+        </div>
+
+        <img src="assets/img/categoria-endurance.png" alt="Endurance">
+
+        <div class="category-info">
+          <div><span>VELOCIDAD</span><strong>320 KM/H</strong></div>
+          <div><span>DIFICULTAD</span><strong>★★★★★</strong></div>
+          <div><span>DURACIÓN</span><strong>3-24H</strong></div>
+          <div><span>NIVEL</span><strong>AVANZADO</strong></div>
+        </div>
+      </div>
+
+      <p class="category-closed-title">ENDURANCE</p>
+    </article>
+
+  </div>
+    
 
 </section>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    <div class="cursor-glow"></div>
+  
+<script src="js/main.js"></script>
+  
+  
+  
+<section class="cta-section">
+  <h2>
+    <span>
+      EL PRÓXIMO PILOTO<br>
+      EN DESTACARSE
+    </span>
+
+    <strong>
+      PODRÍAS SER VOS.
+    </strong>
+  </h2>
+</section>
+  
+  
+  
+  
+  
+  <section class="courses-section" id="cursos">
+  <div class="courses-header">
+    <span>NUESTROS CURSOS</span>
+    <h2>ELEGÍ TU PRÓXIMO NIVEL</h2>
+    <p>Cursos diseñados para potenciar tu rendimiento al máximo.</p>
+  </div>
+
+  <div class="courses-cards">
+
+    <article class="course-card">
+      <h3>BÁSICO</h3>
+
+      <div class="course-price">
+        <strong>$95.000</strong>
+        <span>/mes</span>
+      </div>
+
+      <ul>
+        <li>Introducción al sim racing profesional</li>
+        <li>Configuración del simulador</li>
+        <li>Técnicas básicas de conducción</li>
+        <li>Frenadas y trazadas</li>
+        <li>Control del vehículo</li>
+        <li>Primeras carreras guiadas</li>
+        <li>Certificado de finalización</li>
+      </ul>
+
+      <a href="#" class="course-btn">VER CURSO</a>
+    </article>
+
+    <article class="course-card course-card-featured">
+      <div class="course-badge">MÁS ELEGIDO</div>
+
+      <h3>PRO</h3>
+
+      <div class="course-price">
+        <strong>$175.000</strong>
+        <span>/mes</span>
+      </div>
+
+      <ul>
+        <li>Todo lo del plan básico</li>
+        <li>Análisis de telemetría</li>
+        <li>Optimización de trazadas</li>
+        <li>Gestión de neumáticos</li>
+        <li>Estrategias de carrera</li>
+        <li>Coaching grupal</li>
+        <li>Acceso a campeonatos internos</li>
+      </ul>
+
+      <a href="#" class="course-btn">VER CURSO</a>
+    </article>
+
+    <article class="course-card">
+      <h3>ELITE</h3>
+
+      <div class="course-price">
+        <strong>$195.000</strong>
+        <span>/mes</span>
+      </div>
+
+      <ul>
+        <li>Todo lo del plan PRO</li>
+        <li>Coaching 1 a 1</li>
+        <li>Setup profesional del vehículo</li>
+        <li>Simulación de clasificación y carrera</li>
+        <li>Entrenamiento con escenarios reales</li>
+        <li>Acceso prioritario a torneos</li>
+        <li>Ranking exclusivo</li>
+        <li>Seguimiento personalizado</li>
+      </ul>
+
+      <a href="#" class="course-btn">VER CURSO</a>
+    </article>
+
+  </div>
+</section>
+  
+  
+
+  
+  
+<section class="experience-section" id="experiencia">
+
+  <div class="experience-header">
+    <h2>VIVÍ LA <span>EXPERIENCIA</span></h2>
+    <p>
+      Simuladores de última generación, tecnología profesional y un espacio
+      preparado para el alto rendimiento.
+    </p>
+  </div>
+
+  <div class="experience-gallery">
+    <article class="experience-card experience-card-large">
+      <img src="assets/img/experiencia-1.png" alt="Sala de simuladores APEX">
+    </article>
+
+    <article class="experience-card experience-card-tall">
+      <img src="assets/img/experiencia-2.png" alt="Pilotos en simulador APEX">
+    </article>
+
+    <article class="experience-card">
+      <img src="assets/img/experiencia-3.png" alt="Volante profesional de simulación">
+    </article>
+
+    <article class="experience-card">
+      <img src="assets/img/experiencia-4.png" alt="Piloto entrenando en APEX">
+    </article>
+
+    <article class="experience-card">
+      <img src="assets/img/experiencia-5.png" alt="Simulador profesional APEX">
+    </article>
+  </div>
+
+  <div class="experience-arrows">
+    <button onclick="scrollExperience(-1)">‹</button>
+    <button onclick="scrollExperience(1)">›</button>
+  </div>
+  
+</section>
+
+  
+  
+  <section class="testimonials-section" id="opiniones">
+  <div class="testimonials-header">
+    <h2>
+      LOS RESULTADOS<br>
+      NO MIENTEN
+    </h2>
+  </div>
+
+  <div class="testimonials-marquee">
+    <div class="testimonials-track">
+
+      <article class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Nunca imaginé que un simulador pudiera sentirse tan real. Después de unas clases empecé a bajar mis tiempos vuelta tras vuelta."</p>
+        <h3>Tomás R.</h3>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Los entrenadores están atentos a cada detalle. No es solo manejar, realmente aprendés a competir."</p>
+        <h3>Lucía M.</h3>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Probé otros simuladores, pero APEX está en otro nivel. La telemetría y el coaching hacen toda la diferencia."</p>
+        <h3>Martín G.</h3>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Entré por curiosidad y terminé apasionándome por el sim racing. Hoy espero toda la semana para venir a entrenar."</p>
+        <h3>Agustina C.</h3>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Las instalaciones son increíbles y los simuladores transmiten una sensación de velocidad impresionante."</p>
+        <h3>Nicolás V.</h3>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Competir en los campeonatos de APEX fue una experiencia espectacular. Hay muchísimo nivel y eso te obliga a mejorar."</p>
+        <h3>Franco D.</h3>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Pensé que venía a divertirme un rato y terminé entrenando como si fuera un piloto profesional."</p>
+        <h3>Ignacio P.</h3>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"La sensación de estar en pista es increíble. Todo está pensado para que vivas una experiencia inmersiva de verdad."</p>
+        <h3>Valentina S.</h3>
+      </article>
+
+      <!-- duplicadas para loop infinito -->
+      <article class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Nunca imaginé que un simulador pudiera sentirse tan real. Después de unas clases empecé a bajar mis tiempos vuelta tras vuelta."</p>
+        <h3>Tomás R.</h3>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Los entrenadores están atentos a cada detalle. No es solo manejar, realmente aprendés a competir."</p>
+        <h3>Lucía M.</h3>
+      </article>
+
+    </div>
+  </div>
+</section>
+  
+  
+  <section class="track-cta">
+  <img src="assets/img/pista-lista.png" alt="Pista nocturna" class="track-bg">
+
+  <div class="track-overlay"></div>
+
+  <div class="track-content">
+    <h2>
+      LA PISTA ESTÁ LISTA.<br>
+      <span>¿Y VOS?</span>
+    </h2>
+  </div>
+</section>
+  
+  
+  <footer class="footer">
+  <div class="footer-glow-line"></div>
+
+  <div class="footer-content">
+
+    <div class="footer-brand">
+      <a href="#" class="footer-logo">APEX</a>
+      <span class="footer-sublogo">SIM RACING HUB</span>
+
+      <p>
+        Entrenamiento de alto rendimiento para pilotos que buscan ir un paso más allá.
+      </p>
+    </div>
+
+    <div class="footer-column">
+      <h3>NAVEGACIÓN</h3>
+      <ul>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#tecnologia">Tecnología</a></li>
+        <li><a href="#categorias">Categorías</a></li>
+        <li><a href="#cursos">Cursos</a></li>
+        <li><a href="#experiencia">Experiencias</a></li>
+        <li><a href="#opiniones">Opiniones</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column footer-contact">
+      <h3>CONTACTO</h3>
+
+      <div class="footer-info">
+        <span>📍</span>
+        <p>Av. Libertador 1840,<br>Buenos Aires, Argentina</p>
+      </div>
+
+      <div class="footer-info">
+        <span>📞</span>
+        <p>+54 11 4785 5264</p>
+      </div>
+
+      <div class="footer-info">
+        <span>✉️</span>
+        <p>info@apexsimracing.com</p>
+      </div>
+    </div>
+
+    <div class="footer-column footer-social">
+      <h3>SEGUINOS</h3>
+
+      <a href="#">
+        <span>📷</span>
+        apexs simracing
+      </a>
+
+      <a href="#">
+        <span>▶️</span>
+        /APEXSimRacing
+      </a>
+
+      <a href="#">
+        <span>♪</span>
+        @apexsimulador
+      </a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 <span>APEX</span> Sim Racing Hub.</p>
+  </div>
+</footer>
+  
+  
+  
+  
+  
 </body>
 </html>
